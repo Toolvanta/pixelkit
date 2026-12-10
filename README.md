@@ -1,4 +1,4 @@
-# Image Tools (pixelkit.netlify.app)
+# Image Tools (toolvanta-pixelkit.netlify.app)
 
 Image Tools is a browser-only kit for the small, exact image jobs that sit between design and paperwork: pulling a colour palette out of a photo, naming a hex code, building a favicon set, resizing a logo for every platform, and hitting a KB limit or a print size without guessing. It is for web makers, small brands and people filling in forms who want numbers they can trust and files that never leave their device. This README is the build prompt: an agent given only this file should be able to finish the project to a high standard.
 
@@ -7,7 +7,7 @@ Image Tools is a browser-only kit for the small, exact image jobs that sit betwe
 | Item | Value |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://pixelkit.netlify.app |
+| Live URL | https://toolvanta-pixelkit.netlify.app |
 | Category | A. Image |
 | Sister projects | Image Studio (imgshrink.netlify.app), Photo Magic (picfixer.netlify.app), Collage, GIF & Mockup Desk (gifdesk.netlify.app) |
 | Local dev port | 4200 (`npm run dev`, http://localhost:4200) |
@@ -28,7 +28,7 @@ Current state, checked against the code:
 
 ## 2. Prompt for the AI agent
 
-You are building Image Tools at pixelkit.netlify.app, a set of 13 free image tools that run entirely in the browser. The goal is a site that people bookmark because it gives exact, checkable numbers: the hex codes in a photo, the real KB of the output, the pixel size at 300 DPI, the list of icon files a PWA needs. Every result is shown as a small dashboard first (summary tiles, one chart, then a detailed table) and only then offered for download.
+You are building Image Tools at toolvanta-pixelkit.netlify.app, a set of 13 free image tools that run entirely in the browser. The goal is a site that people bookmark because it gives exact, checkable numbers: the hex codes in a photo, the real KB of the output, the pixel size at 300 DPI, the list of icon files a PWA needs. Every result is shown as a small dashboard first (summary tiles, one chart, then a detailed table) and only then offered for download.
 
 Your users are web makers finishing a site, small business owners with one logo and many platforms, people pushing a photo or signature through a government or university portal, and hobbyists playing with colour. They want to get one job done in under a minute, on a phone or a laptop, without an account and without uploading anything.
 
@@ -603,7 +603,7 @@ English stays at the root. Ten locales are added under prefixes: `es` Spanish, `
 ## 7. Technical SEO
 
 - **Rendering:** static export (`output: "export"`). The H1, intro, steps, explainer, FAQ, related links and JSON-LD are rendered at build time in the server page; each tool is a client island loaded under them. If JavaScript fails, the page still explains the tool.
-- **URLs:** `trailingSlash: true`, lowercase slugs, one canonical per page (`https://pixelkit.netlify.app/<slug>/` or `/<locale>/<slug>/`). No query-string variants are canonical; `?c=` colour links canonicalise to the clean URL.
+- **URLs:** `trailingSlash: true`, lowercase slugs, one canonical per page (`https://toolvanta-pixelkit.netlify.app/<slug>/` or `/<locale>/<slug>/`). No query-string variants are canonical; `?c=` colour links canonicalise to the clean URL.
 - **Robots and sitemap:**
   - `robots.txt` allows all and points to `/sitemap.xml`.
   - `sitemap.xml` lists ready tools, home, blog, posts, about, contact, legal pages and sponsors, with real `lastModified` dates and hreflang alternates for each published locale.
@@ -861,4 +861,4 @@ Lengths are counted in characters including spaces.
 - [ ] Lighthouse CI at 95 or above on all four scores for home and three tools.
 - [ ] Legal pages (about, contact, privacy, cookies with every `pixelkit:` key, terms, disclaimer) and the sponsor list on every tool page.
 - [ ] Both blog posts published with measured numbers.
-- [ ] Deployed to https://pixelkit.netlify.app and checked by hand on a phone and a desktop.
+- [ ] Deployed to https://toolvanta-pixelkit.netlify.app and checked by hand on a phone and a desktop.

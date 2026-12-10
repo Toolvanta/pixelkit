@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Image Tools",
   tagline: "Free Image Tools tools that run in your browser",
   description: "Image Tools for everyone who edits photos for forms and social media: Color palette from image, Favicon and PWA icon generator, Image to WebP/AVIF converter, Batch watermark tool, Simple collage maker, Print photo border maker, 4x6 passport photo sheet, Logo resizer for all platforms, Color name finder, Image to sketch converter, Resize image to exact KB, Signature resizer for forms, Image background color changer. Free tools that run in your browser — your files never leave your device.",
-  url: "https://pixelkit.netlify.app",
+  url: "https://toolvanta-pixelkit.netlify.app",
   theme: { accent: "#ca7bea" },
   tools: [
     { slug: "", name: "Color palette from image", description: "Color palette from image — Extract colors. Free, private and works in your browser; nothing is uploaded." },

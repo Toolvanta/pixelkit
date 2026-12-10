@@ -5,7 +5,7 @@
   "sideEffects": [
     "*.css"
   ],
-  "description": "Image Tools: free browser-only tools (pixelkit.netlify.app)",
+  "description": "Image Tools: free browser-only tools (toolvanta-pixelkit.netlify.app)",
   "scripts": {
     "dev": "next dev -p 4200",
     "build": "next build && node scripts/fix-export.mjs",
